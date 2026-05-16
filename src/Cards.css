@@ -1,0 +1,18 @@
+li {
+  list-style: none;
+}
+img {
+  width: 100%;
+  height: auto;
+  /* object-fit: cover; */
+}
+.cards-container {
+  display: flex;
+  row-gap: 3rem;
+  column-gap: 3rem;
+  flex-wrap: wrap;
+  padding: 0;
+}
+.card {
+  width: 20%;
+}
